@@ -1,0 +1,16 @@
+.banner_card{
+  padding: 10px 10px;
+border-radius: 20px;
+background-color: rgb(245, 248, 248);
+box-shadow: 8px 8px 5px 5px grey;
+}
+.btn:hover{
+  cursor: pointer;
+  background: rgb(63, 63, 155);
+  color: white;
+}
+.banner_card:hover{
+   transition: all 0.3s ease;
+  box-shadow: 8px 8px 5px 5px grey;
+  background: rgb(157, 160, 161);
+}

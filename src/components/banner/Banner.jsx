@@ -10,7 +10,7 @@ const Banner = () => {
           <div className='banner_card' key={index} style={{width:"380px",height:"550px",padding:"20px 20px"}}>
            <div key={index}>
               <Link to={`/product/${item.id}`}>
-<img style={{width:"320px",height:"270px"}} src={item.img} alt="/" />
+<img style={{width:"300px",height:"270px"}} src={item.img} alt="/" />
         </Link>
         <h3 style={{fontSize:"20px" ,fontWeight:"400",color:"black" ,}}>{item.title}</h3>
         <b style={{fontSize:"20px",color:"blue"}}>{item.price}</b>
